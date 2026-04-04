@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "welcome-to-demo-blog",
+    "title": "Welcome to Your Auto Blog Template",
+    "description": "A quick introduction to the AnalogJS Auto Blog Template and how to get started.",
+    "category": "technology",
+    "tags": ["getting-started", "template", "autoblog"],
+    "date": "2025-01-01",
+    "tldr": "Clone this template, edit data/config.json, enable GitHub Actions, and your AI-powered blog is live.",
+    "published": true
+  }
+]

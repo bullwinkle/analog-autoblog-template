@@ -1,0 +1,49 @@
+{
+  "blog": {
+    "name": "Demo Auto Blog",
+    "tagline": "AI-powered articles on technology and innovation",
+    "description": "A template blog powered by GitHub Models AI — clone, configure, and publish automatically.",
+    "url": "https://username.github.io/analog-autoblog-template",
+    "language": "en",
+    "author": "Auto Blog Bot"
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "Technology",
+      "description": "Latest trends and insights in software, hardware, and digital innovation."
+    },
+    {
+      "id": "productivity",
+      "label": "Productivity",
+      "description": "Tools, techniques, and mindsets to work smarter and ship faster."
+    },
+    {
+      "id": "ai",
+      "label": "Artificial Intelligence",
+      "description": "Deep dives into AI, machine learning, and the future of intelligent systems."
+    }
+  ],
+  "style": {
+    "primaryColor": "#1a1a2e",
+    "accentColor": "#f0a500",
+    "headingFont": "Oswald",
+    "bodyFont": "Inter",
+    "logo": null
+  },
+  "generation": {
+    "model": "openai/gpt-4.1-mini",
+    "schedule": "0 8 * * *",
+    "articlesPerRun": 1,
+    "topicPrompt": "Generate one strong, original article topic for a tech blog covering technology, productivity, and AI. The topic should be timely, interesting to developers and tech professionals, and not already published. Return JSON: { \"title\": \"...\", \"slug\": \"...\", \"category\": \"technology|productivity|ai\", \"rationale\": \"why this is interesting\", \"priority\": 1-10 }",
+    "writerPrompt": "You are a sharp, authoritative tech journalist writing for a sophisticated developer audience. Write a complete, high-quality article about the given topic. The article should be informative, well-structured, and engaging. Use the provided article structure as a guide.",
+    "factCheckPrompt": "You are a fact-checker for a tech publication. Review the following article for factual accuracy, outdated information, and misleading claims. Return JSON: { \"approved\": true/false, \"issues\": [\"list of issues if any\"], \"suggestions\": [\"improvement suggestions\"] }",
+    "voice": "Sharp, modern, trustworthy editorial voice — like Wired or The Verge but more technical",
+    "articleStructure": ["hook", "tldr", "explanation", "evidence", "practical", "caveats", "conclusion"]
+  },
+  "seo": {
+    "generateSitemap": true,
+    "generateRSS": true,
+    "ogImage": true
+  }
+}
